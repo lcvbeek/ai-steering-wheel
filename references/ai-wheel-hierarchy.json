@@ -1,0 +1,350 @@
+{
+  "Originality": {
+    "description": "Decide between generating novel, creative ideas or sticking to proven, reliable standards",
+    "color": "#ee8a82",
+    "branches": {
+      "Novel": {
+        "Creative": {
+          "Imaginative": "For creating detailed mental pictures of things that don't exist yet.",
+          "Inventive": "For generating new solutions or mechanisms that haven't been tried before.",
+          "Original": "For producing unique outputs that aren't derivative or recycled.",
+          "Generative": "For producing high volume and wide variety rather than refining single ideas."
+        },
+        "Unexpected": {
+          "Surprising": "For subverting expectations with unanticipated directions.",
+          "Counterintuitive": "For challenging conventional wisdom with insights that seem wrong at first.",
+          "Non-obvious": "For revealing connections or implications that aren't immediately apparent.",
+          "Twist": "For dramatically reversing direction or revealing hidden meaning."
+        },
+        "Innovative": {
+          "Cutting-edge": "For incorporating the absolute latest developments or methodologies.",
+          "Pioneering": "For being first to explore new territory or establish new approaches.",
+          "Breakthrough": "For solving problems that were previously considered impossible.",
+          "Novel": "For introducing approaches that haven't been applied in this context before."
+        },
+        "Fresh": {
+          "New": "For introducing recent updates or current information.",
+          "Different": "For distinguishing clearly from existing alternatives or previous versions.",
+          "Unconventional": "For departing from standard methods in favor of unique alternatives.",
+          "Distinctive": "For creating a recognizable, signature style that stands out."
+        }
+      },
+      "Proven": {
+        "Conventional": {
+          "Standard": "For meeting established baseline requirements and norms.",
+          "Traditional": "For drawing on heritage, history, or long-standing practices.",
+          "Mainstream": "For aligning with what the general audience recognizes and accepts.",
+          "Established": "For referencing recognized authorities and accepted institutions."
+        },
+        "Reliable": {
+          "Dependable": "For ensuring consistent performance every time.",
+          "Trustworthy": "For building confidence through demonstrated credibility.",
+          "Battle-tested": "For using approaches validated under high-stress real-world conditions.",
+          "Stable": "For creating foundations that won't fluctuate or break under pressure."
+        },
+        "Standard": {
+          "Industry-norm": "For matching what competitors or peers are doing.",
+          "Best-practice": "For following optimized, widely-agreed-upon methods.",
+          "Typical": "For representing the average or median approach.",
+          "Expected": "For delivering exactly what the audience anticipates with no surprises."
+        },
+        "Tested": {
+          "Validated": "For using ideas confirmed by external feedback or market acceptance.",
+          "Verified": "For ensuring facts have been checked against reliable sources.",
+          "Time-tested": "For drawing on wisdom that has endured over generations.",
+          "Safe-bet": "For choosing the low-risk option with highest probability of success."
+        }
+      }
+    }
+  },
+  "Grounding": {
+    "description": "Adjust the altitude of thinking—zooming in to concrete details or zooming out to abstract concepts",
+    "color": "#7c9eb2",
+    "branches": {
+      "Concrete": {
+        "Specific": {
+          "Precise": "For specifying exact measurements, data, or strict constraints.",
+          "Exact": "For requiring literal matches with no deviation.",
+          "Particular": "For selecting one specific option from multiple possibilities.",
+          "Explicit": "For stating things clearly so nothing is left to interpretation."
+        },
+        "Tactical": {
+          "Actionable": "For providing advice that can be immediately acted upon.",
+          "Executable": "For delivering instructions or code ready to run without modification.",
+          "Step-by-step": "For breaking down processes into sequential, ordered instructions.",
+          "Hands-on": "For enabling direct practice and interaction rather than passive consumption."
+        },
+        "Practical": {
+          "Applied": "For translating theory into real-world implementation.",
+          "Useful": "For prioritizing utility and functional value over elegance.",
+          "Implementable": "For ensuring plans are feasible within current constraints and resources.",
+          "Realistic": "For grounding expectations in what is actually achievable."
+        },
+        "Detailed": {
+          "Granular": "For examining the smallest constituent parts and sub-components.",
+          "Thorough": "For ensuring complete coverage with nothing overlooked.",
+          "In-depth": "For exploring complexity and nuance rather than surface-level understanding.",
+          "Comprehensive": "For addressing every angle and dimension of the subject."
+        }
+      },
+      "Abstract": {
+        "Conceptual": {
+          "Theoretical": "For exploring what could work based on logic and models rather than evidence.",
+          "Philosophical": "For questioning fundamental assumptions and examining underlying meaning.",
+          "Principle-based": "For reasoning from first principles or core values rather than precedent.",
+          "Ideal": "For describing the perfect state without accounting for constraints."
+        },
+        "Strategic": {
+          "Long-term": "For thinking years into the future rather than immediate concerns.",
+          "Vision-level": "For painting an inspiring destination without defining every step.",
+          "Directional": "For setting a course and orientation without specifying the route.",
+          "Overarching": "For identifying themes that connect multiple disparate efforts."
+        },
+        "High-level": {
+          "Summary": "For condensing content down to only the key takeaways.",
+          "Overview": "For providing a quick sense of the overall shape and structure.",
+          "Broad-strokes": "For painting the general picture without fine details.",
+          "Zoomed-out": "For showing context and relationship to surrounding topics."
+        },
+        "Big-picture": {
+          "Holistic": "For treating the subject as an interconnected whole rather than isolated parts.",
+          "Systems-level": "For analyzing inputs, outputs, feedback loops, and interdependencies.",
+          "Macro": "For examining large-scale patterns and trends rather than individual cases.",
+          "Forest-not-trees": "For maintaining perspective on the whole without getting lost in details."
+        }
+      }
+    }
+  },
+  "Risk": {
+    "description": "Determine the feasibility and boldness of the output, choosing between aggressive moonshots and safe, validated bets",
+    "color": "#c97b7b",
+    "branches": {
+      "Bold": {
+        "Aggressive": {
+          "Forceful": "For pushing through resistance and objections with energy.",
+          "Assertive": "For stating wants and needs directly without apology or hedging.",
+          "Direct": "For cutting through politeness and social niceties to save time.",
+          "Uncompromising": "For maintaining firm standards or demands without negotiation."
+        },
+        "Ambitious": {
+          "Aspirational": "For setting goals that inspire hope even if not immediately achievable.",
+          "Stretch": "For targeting goals just barely within reach that require full effort.",
+          "Moonshot": "For pursuing 10x improvements that require fundamental reinvention.",
+          "Transformative": "For aiming to completely alter the current state rather than improve it."
+        },
+        "Experimental": {
+          "Exploratory": "For venturing into unknown territory to discover what exists.",
+          "Trial": "For testing ideas on a limited basis to see if they work.",
+          "Unproven": "For pursuing ideas that have no supporting data yet.",
+          "Edge-case": "For addressing unusual scenarios outside the typical range."
+        },
+        "Boundary-pushing": {
+          "Challenging": "For questioning fundamental assumptions rather than accepting them.",
+          "Disruptive": "For breaking established models and creating new categories.",
+          "Radical": "For departing dramatically from accepted norms and practices.",
+          "Provocative": "For deliberately provoking reaction and stimulating debate."
+        }
+      },
+      "Safe": {
+        "Conservative": {
+          "Careful": "For proceeding with attention and caution to avoid mistakes.",
+          "Prudent": "For exercising wisdom and foresight in decision-making.",
+          "Measured": "For taking slow, controlled action rather than rushing forward.",
+          "Restrained": "For holding back full effort or resources as protection."
+        },
+        "Cautious": {
+          "Risk-aware": "For acknowledging and accounting for potential downsides.",
+          "Hedged": "For maintaining backup plans and alternative paths.",
+          "Guarded": "For protecting information, assets, or positions from exposure.",
+          "Deliberate": "For thinking carefully before acting rather than moving quickly."
+        },
+        "Validated": {
+          "Evidence-based": "For relying only on documented facts and verifiable data.",
+          "Data-backed": "For supporting claims with specific numbers and measurements.",
+          "Proven-out": "For scaling approaches that have already demonstrated success.",
+          "De-risked": "For systematically removing variables that could cause failure."
+        },
+        "Proven": {
+          "Low-risk": "For prioritizing safety and certainty over potential gains.",
+          "Incremental": "For advancing through small, manageable steps rather than leaps.",
+          "Evolutionary": "For adapting slowly over time rather than revolutionary change.",
+          "Sure-thing": "For choosing options with guaranteed or near-certain outcomes."
+        }
+      }
+    }
+  },
+  "Scope": {
+    "description": "Define the boundaries of the output, deciding between a focused, narrow approach and an expansive, comprehensive one",
+    "color": "#d4a574",
+    "branches": {
+      "Focused": {
+        "Narrow": {
+          "Targeted": "For aiming at one specific segment rather than everyone.",
+          "Limited": "For setting strict boundaries on what's included.",
+          "Constrained": "For working within specific limits of budget, time, or resources.",
+          "Bounded": "For clearly defining the edges and limits of the problem space."
+        },
+        "Constrained": {
+          "Defined": "For explicitly stating what is included and excluded.",
+          "Scoped": "For agreeing on specific, bounded deliverables.",
+          "Contained": "For preventing expansion beyond original boundaries.",
+          "Finite": "For establishing clear endpoints and limits."
+        },
+        "Tight": {
+          "Concise": "For expressing maximum meaning in minimum words.",
+          "Compact": "For minimizing footprint and maximizing density.",
+          "Economical": "For using the least resources necessary to achieve the goal.",
+          "Lean": "For eliminating all waste and unnecessary elements."
+        },
+        "Singular": {
+          "One-thing": "For identifying and focusing on the single most important priority.",
+          "Focused-bet": "For committing all resources to one specific approach.",
+          "Core": "For isolating the central, indispensable element.",
+          "Essential-only": "For stripping away everything that isn't absolutely necessary."
+        }
+      },
+      "Expansive": {
+        "Broad": {
+          "Wide-ranging": "For touching on many topics lightly rather than diving deep into one.",
+          "Multi-faceted": "For examining a subject from multiple angles and perspectives.",
+          "Diverse": "For including different viewpoints, demographics, or approaches.",
+          "Sweeping": "For making generalizations that cover a wide territory."
+        },
+        "Comprehensive": {
+          "Complete": "For including all necessary components with nothing missing.",
+          "Exhaustive": "For exploring every possibility until all options are covered.",
+          "All-encompassing": "For creating frameworks that account for everything.",
+          "Thorough": "For checking every detail and leaving no stone unturned."
+        },
+        "Wide-ranging": {
+          "Extensive": "For covering a large amount of material or territory.",
+          "Far-reaching": "For considering impacts and implications at a distance.",
+          "Broad-spectrum": "For addressing many different types or categories at once.",
+          "Multiple": "For generating many different options rather than converging on one."
+        },
+        "Extensive": {
+          "In-depth": "For going deep into one vertical area rather than staying surface-level.",
+          "Full": "For including the complete package with all components.",
+          "Detailed": "For increasing resolution and precision throughout.",
+          "Kitchen-sink": "For including everything possible just in case it's needed."
+        }
+      }
+    }
+  },
+  "Style": {
+    "description": "Decide between making the output clear and easy to understand versus compelling and engaging",
+    "color": "#9b8aa8",
+    "branches": {
+      "Clear": {
+        "Simple": {
+          "Straightforward": "For following a linear path with no tricks or complexity.",
+          "Uncomplicated": "For removing complex parts and dependencies.",
+          "Easy": "For minimizing cognitive load and mental effort required.",
+          "Basic": "For explaining foundational fundamentals without advanced concepts."
+        },
+        "Accessible": {
+          "Readable": "For using good formatting, grammar, and structure for easy scanning.",
+          "Understandable": "For making sense to people without specialized knowledge.",
+          "User-friendly": "For creating easy interaction and low-friction experience.",
+          "Approachable": "For using warm, welcoming tone that doesn't intimidate."
+        },
+        "Direct": {
+          "Blunt": "For delivering hard truths without softening or cushioning.",
+          "Explicit": "For stating implications openly rather than leaving them unsaid.",
+          "To-the-point": "For reaching the conclusion immediately without building up.",
+          "No-fluff": "For removing unnecessary adjectives, qualifiers, and filler words."
+        },
+        "Minimal": {
+          "Clean": "For achieving aesthetic and functional minimalism.",
+          "Stripped-down": "For reducing to bare essentials with no decoration.",
+          "No-jargon": "For using common words instead of technical or industry terms.",
+          "Minimal": "For using the absolute least amount necessary."
+        }
+      },
+      "Compelling": {
+        "Persuasive": {
+          "Compelling": "For creating an irresistible urge to agree or act.",
+          "Convincing": "For overcoming skepticism with logical or emotional proof.",
+          "Influential": "For shaping opinions and changing minds subtly or overtly.",
+          "Magnetic": "For attracting attention and holding it effortlessly."
+        },
+        "Engaging": {
+          "Captivating": "For holding interest so completely that distractions fade away.",
+          "Hooky": "For grabbing attention immediately in the first few seconds.",
+          "Gripping": "For creating tension or excitement that demands to be finished.",
+          "Immersive": "For pulling the audience into a complete, absorbing experience."
+        },
+        "Evocative": {
+          "Resonant": "For striking a chord that feels personally meaningful or true.",
+          "Moving": "For eliciting a strong emotional response or connection.",
+          "Atmospheric": "For setting a distinct mood or feeling through tone.",
+          "Visceral": "For appealing to gut feelings and physical instincts."
+        },
+        "Punchy": {
+          "Dynamic": "For varying rhythm and pace to keep energy high.",
+          "Vibrant": "For using colorful, lively language that pops.",
+          "Energetic": "For conveying enthusiasm and momentum.",
+          "Snappy": "For using short, sharp phrasing that lands with impact."
+        }
+      }
+    }
+  },
+  "Certainty": {
+    "description": "Set the tone and confidence level, choosing between definitive, strong assertions and exploratory, open-ended inquiry",
+    "color": "#7a9e8e",
+    "branches": {
+      "Definitive": {
+        "Confident": {
+          "Assured": "For projecting quiet confidence that comes from competence.",
+          "Self-assured": "For demonstrating internal belief and conviction.",
+          "Certain": "For expressing zero doubt about the conclusion.",
+          "Conviction": "For showing deep moral or logical belief in the position."
+        },
+        "Decisive": {
+          "Firm": "For standing ground and maintaining a position.",
+          "Resolved": "For demonstrating that the decision has been made.",
+          "Committed": "For promising definite future action.",
+          "Clear-choice": "For identifying the winner or best option unambiguously."
+        },
+        "Strong": {
+          "Forceful": "For adding energy, weight, and power to the message.",
+          "Emphatic": "For stressing importance and demanding attention.",
+          "Unequivocal": "For leaving no room for argument or alternative interpretation.",
+          "Powerful": "For creating emotional impact that moves people."
+        },
+        "Committed": {
+          "All-in": "For dedicating total resources without reservation.",
+          "Dedicated": "For showing persistent effort over time.",
+          "Resolute": "For demonstrating determination to see it through.",
+          "Unwavering": "For maintaining steady course under pressure or doubt."
+        }
+      },
+      "Exploratory": {
+        "Tentative": {
+          "Provisional": "For offering temporary placeholders that may change.",
+          "Preliminary": "For marking this as an early draft subject to revision.",
+          "Initial": "For presenting a starting point, not a final position.",
+          "Soft": "For making gentle suggestions rather than firm directives."
+        },
+        "Questioning": {
+          "Curious": "For expressing genuine interest in knowing more.",
+          "Inquiry-based": "For learning through asking rather than asserting.",
+          "Probing": "For digging deeper beneath surface-level answers.",
+          "Wondering": "For engaging in open speculation without conclusions."
+        },
+        "Nuanced": {
+          "Balanced": "For giving equal weight to competing perspectives.",
+          "Considered": "For showing the thought process and deliberation behind the position.",
+          "Multi-dimensional": "For examining multiple interacting variables simultaneously.",
+          "Textured": "For adding rich detail and complexity to flat statements."
+        },
+        "Open-ended": {
+          "Unresolved": "For highlighting questions and problems left to solve.",
+          "Flexible": "For allowing future changes and pivots.",
+          "Exploratory": "For mapping territory without claiming to know the destination.",
+          "Multiple-paths": "For offering several valid options rather than one answer."
+        }
+      }
+    }
+  }
+}
