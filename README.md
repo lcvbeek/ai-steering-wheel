@@ -1,6 +1,9 @@
-# AI Steering Wheel Director
+![The AI Steering Wheel visual by Hilary Gridley](https://substackcdn.com/image/fetch/$s_!ziLf!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71b3a068-6d12-4c69-8d4b-81bc35930f87_2214x1212.png)
+
+# AI Steering Wheel
 
 A Claude skill that pushes you toward more specific, actionable direction by applying the Steering Wheel framework when you use vague descriptors like "make it better" or "more engaging."
+Based on [Hilary Gridley's AI Steering Wheel](https://hils.substack.com/p/a-feelings-wheel-but-for-robots).
 
 ## What It Does
 
